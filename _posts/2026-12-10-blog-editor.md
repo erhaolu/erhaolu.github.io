@@ -11,4 +11,4 @@ tags: VSCode
 还是程序员们的工具好用啊。
 
 
-![hstech](/assets/posts/2026-12-10-blog-editor/vscode_editor.jpg)
+![vscode](/assets/posts/2026-12-10-blog-editor/vscode_editor.jpg)
