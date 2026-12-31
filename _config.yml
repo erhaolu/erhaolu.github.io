@@ -5,7 +5,7 @@ permalink: /posts/:year-:month-:day-:title.html
 # minima 主题设置
 theme: minima
 show_excerpts: true
-author: © 2026 Rd02Goods
+author: © 2026 Road02Goods
 #github_username: erhaolu
 
 header_pages:
